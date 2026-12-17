@@ -1,28 +1,31 @@
-# 自定义 直连
+[general]
+; 只放自定义规则，其余沿用 ACL4SSR 原配置
+
+[ruleset]
 # Google 系 .cn 域名走代理
-DOMAIN-SUFFIX,google.cn,♻️ 自动选择
-DOMAIN-SUFFIX,google.com.cn,♻️ 自动选择
-DOMAIN-SUFFIX,g.cn,♻️ 自动选择
-DOMAIN-SUFFIX,googleapis.cn,♻️ 自动选择
-DOMAIN-SUFFIX,gstatic.cn,♻️ 自动选择
-DOMAIN-SUFFIX,googlecnapps.cn,♻️ 自动选择
-DOMAIN-SUFFIX,gstaticcnapps.cn,♻️ 自动选择
-DOMAIN-SUFFIX,52pokemon.cc,♻️ 自动选择
-DOMAIN-SUFFIX,cn,DIRECT
-DOMAIN-SUFFIX,rmdown.com,DIRECT
-DOMAIN-SUFFIX,qpic.ws,DIRECT
-DOMAIN-SUFFIX,ttimg.net,DIRECT
-DOMAIN-SUFFIX,goofish.com,DIRECT
-DOMAIN-SUFFIX,360buyimg.com,DIRECT
-DOMAIN-SUFFIX,11img.com,DIRECT
-DOMAIN-SUFFIX,yuanshen.com,DIRECT
-DOMAIN-SUFFIX,chiphell.com,DIRECT
-DOMAIN-SUFFIX,ariang.js.org,DIRECT
-DOMAIN-SUFFIX,api.dler.io,DIRECT
-IP-CIDR,123.0.0.0/8,no-resolve,DIRECT
-IP-CIDR,200.0.0.0/8,no-resolve,DIRECT
-IP-CIDR,200.67.0.0/16,no-resolve,DIRECT
+ruleset=♻️ 自动选择,[]DOMAIN-SUFFIX,google.cn
+ruleset=♻️ 自动选择,[]DOMAIN-SUFFIX,google.com.cn
+ruleset=♻️ 自动选择,[]DOMAIN-SUFFIX,g.cn
+ruleset=♻️ 自动选择,[]DOMAIN-SUFFIX,googleapis.cn
+ruleset=♻️ 自动选择,[]DOMAIN-SUFFIX,gstatic.cn
+ruleset=♻️ 自动选择,[]DOMAIN-SUFFIX,googlecnapps.cn
+ruleset=♻️ 自动选择,[]DOMAIN-SUFFIX,gstaticcnapps.cn
+ruleset=♻️ 自动选择,[]DOMAIN-SUFFIX,52pokemon.cc
+ruleset=♻️ 自动选择,[]DOMAIN,app.folo.is
+ruleset=♻️ 自动选择,[]DOMAIN-SUFFIX,jsdelivr.net
 
-
-DOMAIN,app.folo.is,♻️ 自动选择
-DOMAIN-SUFFIX,jsdelivr.net,♻️ 自动选择
+# 自定义直连
+ruleset=DIRECT,[]DOMAIN-SUFFIX,cn
+ruleset=DIRECT,[]DOMAIN-SUFFIX,rmdown.com
+ruleset=DIRECT,[]DOMAIN-SUFFIX,qpic.ws
+ruleset=DIRECT,[]DOMAIN-SUFFIX,ttimg.net
+ruleset=DIRECT,[]DOMAIN-SUFFIX,goofish.com
+ruleset=DIRECT,[]DOMAIN-SUFFIX,360buyimg.com
+ruleset=DIRECT,[]DOMAIN-SUFFIX,11img.com
+ruleset=DIRECT,[]DOMAIN-SUFFIX,yuanshen.com
+ruleset=DIRECT,[]DOMAIN-SUFFIX,chiphell.com
+ruleset=DIRECT,[]DOMAIN-SUFFIX,ariang.js.org
+ruleset=DIRECT,[]DOMAIN-SUFFIX,api.dler.io
+ruleset=DIRECT,[]IP-CIDR,123.0.0.0/8,no-resolve
+ruleset=DIRECT,[]IP-CIDR,200.0.0.0/8,no-resolve
+ruleset=DIRECT,[]IP-CIDR,200.67.0.0/16,no-resolve
